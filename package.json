@@ -1,0 +1,13 @@
+{
+  "name": "mfe-contract",
+  "version": "0.1.0",
+  "description": "Shared types describing the contract between the shell and every MFE.",
+  "type": "module",
+  "main": "./index.ts",
+  "types": "./index.ts",
+  "files": [
+    "index.ts",
+    "README.md"
+  ],
+  "private": false
+}
